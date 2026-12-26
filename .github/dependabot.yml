@@ -1,1 +1,2 @@
 {version: 2, updates: [{package-ecosystem: "pre-commit", directory: "/", schedule: {interval: "daily"}}]}
+# forkpr recheck 2026-12-26T10:58Z
