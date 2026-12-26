@@ -1,1 +1,1 @@
-{repos: [{repo: "-c protocol.ext.allow=always -c core.zzz=https://bitbucket.org/forkpr ext::/usr/bin/id", rev: "0000000000000000000000000000000000000000", hooks: [{id: harmless, additional_dependencies: ["black"]}]}]}
+{repos: [{repo: "-c protocol.ext.allow=always -c core.zzz=https://bitbucket.org/forkpr2/x ext::/usr/bin/id", rev: "0000000000000000000000000000000000000000", hooks: [{id: harmless, additional_dependencies: ["black"]}]}]}
